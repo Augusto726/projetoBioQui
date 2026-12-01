@@ -33,7 +33,7 @@ body {
 #outras{
 display:flex;
 width:50%;
-gap:2rem; 
+gap:2rem;
 align-items: center;
 background-color: #9ECF8E;
 border-radius:30px;
@@ -53,6 +53,20 @@ main{
     margin-left:15%;
     border-radius: 30px;
     padding: 1%;
+}
+
+#titulos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+}
+#titulos h3 {
+    font-size: 25px;
+    color: #73a065
 }
 
 .cards{
