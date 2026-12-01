@@ -55,6 +55,20 @@ main{
     padding: 1%;
 }
 
+#titulos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+}
+#titulos h3 {
+    font-size: 25px;
+    color: #73a065
+}
+
 .cards{
     color: black;
     background-color:#BDDDB2;
