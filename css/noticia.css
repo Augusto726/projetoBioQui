@@ -113,4 +113,11 @@ footer{
     background-color:  #8EC67D;
     padding: 1rem;
     text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content:space-evenly;
+    gap: 400px;
 }
