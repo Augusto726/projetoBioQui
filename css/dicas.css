@@ -131,6 +131,74 @@ h2 {
     flex-direction: row;
     justify-content: space-between;
     margin: 20px;
+    color: #D9EBD3;
+}
+
+#provas {
+    background-color: #84be71;
+    display: flex;
+    margin: 20px;
+    padding: 20px;
+    justify-content: space-between;
+    color: #D9EBD3;
+    font-size: 32px;
+    border-radius: 20px;
+    font-family: sans-serif;
+}
+
+#provas a {
+    text-decoration: none;
+    color: #D9EBD3;
+    text-decoration: underline;
+    margin: 20px;
+    background-color: #66c047;
+    padding: 10px;
+    text-align: center;
+}
+
+#provaimg img {
+    border-radius: 20px;
+}
+
+#downloadprova {
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    margin: 20px;
+}
+
+#videomae {
+    background-color: #f1f3f1;
+    margin: 20px;
+    padding: 20px;
+    font-family: sans-serif;
+    border-radius: 20px; 
+}
+
+#videoEstudo {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
     
 }
+
+.cima-card a{
+    text-decoration: none;
+    color: #D9EBD3;
+    text-decoration: underline;
+}
+
+
+#videoEstudo .card {
+    width: 48%;
+}
+
+#conteudos-complementares {
+    font-family: sans-serif;
+    align-items: center;
+}
+
 
