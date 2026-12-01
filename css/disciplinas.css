@@ -8,7 +8,7 @@ header{
     background-color: #8EC67D;
     display:flex;
     flex-wrap:nowrap;
-    gap:70rem;
+    gap:38%;
     height:70px;
     color:white;
 }
@@ -32,8 +32,8 @@ body {
 
 #outras{
 display:flex;
-width:38rem;
-gap:2rem;
+width:50%;
+gap:2rem; 
 align-items: center;
 background-color: #9ECF8E;
 border-radius:30px;
