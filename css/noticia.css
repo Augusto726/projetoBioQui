@@ -33,11 +33,7 @@ body {
 #outras{
 display:flex;
 width:50%;
-<<<<<<< HEAD
 gap:2rem;
-=======
-gap:2rem; 
->>>>>>> af5a494d3e775340db965626787eee0deeea42ee
 align-items: center;
 background-color: #9ECF8E;
 border-radius:30px;
