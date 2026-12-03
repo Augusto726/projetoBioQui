@@ -58,13 +58,19 @@ h1{
     margin-left:5%;
     border-radius: 30px;
     background-color: #9ECF8E;
-
+    transition: animate__backInLeft;
+    margin-bottom: 1rem;
 }
-
 #cards_carreiras img {
     width: 25%;
     height: 100%;
+    object-fit: cover;
     border-radius: 30px;
+    transition: width 500ms ease;
+}
+
+#cards_carreiras img:hover{
+    width: 40%;
 }
 
 body{
@@ -77,6 +83,18 @@ body{
 }
 
 footer{
-    background-color: #8EC67D;
-    margin-top: 3%;
+    background-color:  #8EC67D;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content:space-evenly;
+    gap: 400px;
+}
+
+footer a {
+color: black;
 }
