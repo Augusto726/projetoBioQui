@@ -136,7 +136,7 @@ h2 {
 }
 
 #provas {
-    background-color: #84be71;
+    background-color: rgba(132, 190, 113, 0.725);
     display: flex;
     margin: 20px;
     padding: 20px;
