@@ -1,0 +1,102 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #8EC67D;
+    display:flex;
+    flex-wrap:nowrap;
+    gap:38%;
+    height:70px;
+    color:white;
+}
+header a{
+    color: white;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+}
+
+body {
+    background-color: #F5EFE6;
+}
+
+#logo img{
+    width:50%;
+    height:100%;
+}
+
+#outras{
+display:flex;
+width:50%;
+gap:2rem;
+align-items: center;
+background-color: #9ECF8E;
+border-radius:30px;
+padding: 0 1rem;
+font-size: x-large;
+}
+
+main{
+    margin-top: 3%;
+}
+
+#bem-vindo{
+    color: #D9EBD3;
+    background-color:#8EC67D;
+    text-align: center;
+    width: 70%;
+    margin-left:15%;
+    border-radius: 30px;
+    padding: 1%;
+}
+
+.cards{
+    color: black;
+    background-color:#BDDDB2;
+    text-align: center;
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 30px;
+    margin-top: 1.5rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
+    border: 1px solid #719e63
+}
+
+a {
+    color: black;
+}
+
+#disciplinas {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#disciplinas img {
+    width:5rem;
+    height:4rem;
+    object-fit: cover;
+    scale: 1.7;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+
+footer{
+    background-color:  #8EC67D;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content:space-evenly;
+    gap: 400px;
+}

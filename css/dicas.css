@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#h2-hero {
+    font-size: 40px;
+}
+
+#bemvindo {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+    font-family: sans-serif;
+    
+}
+
+.colore {
+    color: #8EC67D;
+}
+
+header{
+    background-color: #8EC67D;
+    display:flex;
+    flex-wrap:nowrap;
+    gap:38%;
+    height:70px;
+    color:white;
+}
+header a{
+    color: white;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+}
+
+
+#logo img{
+    width:50%;
+    height:100%;     
+}
+
+
+#outras{
+display:flex;
+width:50%;
+gap:1.8rem; 
+align-items: center;
+background-color: #9ECF8E;
+border-radius:30px;
+padding: 0 1rem;
+font-size: x-large;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 30%;
+    background: linear-gradient(to right, #88c175, #9ECF8E);
+    border-radius: 20px;
+    font-family: sans-serif;
+    color: #D9EBD3;
+    
+}
+
+h2 {
+    color: #8EC67D;
+}
+
+
+
+#dicasmae {
+    background-color: #f1f3f1;
+    margin: 20px;
+    padding: 20px;
+    font-family: sans-serif;
+    border-radius: 20px;
+}
+
+#cards-dicas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.cima-card {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.cima-card img {
+    width: 100px;
+    margin-bottom: 20px;
+    background-color: #8EC67D;
+    border-radius: 20px;
+}
+
+#cards-dicas img {
+    width: 70px;
+}
+
+#vestibulares {
+    background-color: #f1f3f1;
+    font-family: sans-serif;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.card-vestibular {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    width: 30%;
+    background: linear-gradient(to right, #88c175, #9ECF8E);
+    border-radius: 20px;
+    font-family: sans-serif;
+    color: #D9EBD3;
+    
+}
+
+
+.cards-vestibular {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 20px;
+    color: #D9EBD3;
+}
+
+#provas {
+    background-color: #84be71;
+    display: flex;
+    margin: 20px;
+    padding: 20px;
+    justify-content: space-between;
+    color: #D9EBD3;
+    font-size: 32px;
+    border-radius: 20px;
+    font-family: sans-serif;
+}
+
+#provas a {
+    text-decoration: none;
+    color: #D9EBD3;
+    text-decoration: underline;
+    margin: 20px;
+    background-color: #66c047;
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+}
+
+#provaimg img {
+    border-radius: 20px;
+}
+
+#downloadprova {
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    margin: 20px;
+}
+
+#videomae {
+    background-color: #f1f3f1;
+    margin: 20px;
+    padding: 20px;
+    font-family: sans-serif;
+    border-radius: 20px; 
+}
+
+#videoEstudo {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+}
+
+.cima-card a{
+    text-decoration: none;
+    color: #D9EBD3;
+    text-decoration: underline;
+}
+
+
+#videoEstudo .card {
+    width: 48%;
+}
+
+#conteudos-complementares {
+    font-family: sans-serif;
+    align-items: center;
+}
+
+footer{
+    background-color:  #8EC67D;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content:space-evenly;
+    gap: 400px;
+}
+
+footer a {
+color: black;
+}
+
+#downloadprova a {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+}
+
+#downloadprova a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+    animation: brilho 1.6s infinite;
+    pointer-events: none; 
+}
+
+@keyframes brilho {
+    0% { left: -100%; }
+    50%, 100% { left: 150%; }
+}
