@@ -37,13 +37,16 @@ padding: 0 1rem;
 font-size: x-large;
 }
 
+body{
+    background-color:#F5EFE6;
+}
+
 main{
-    background-color:white;
     margin-top: 3%;
 }
 
 #bem-vindo{
-    color: #D9EBD3;
+    color: #ffffff;
     background-color:#8EC67D;
     text-align: center;
     width: 70%;
