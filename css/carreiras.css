@@ -60,6 +60,7 @@ h1{
     background-color: #9ECF8E;
     transition: animate__backInLeft;
     margin-bottom: 1rem;
+    border: 1px solid #719e63
 }
 #cards_carreiras img {
     width: 25%;
