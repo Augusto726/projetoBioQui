@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR" >
     <head>
         <meta charset="UTF-8"/>
         <title>Noticias-BioQui</title>
@@ -25,6 +25,13 @@
             <section id="bem-vindo">
                 <h1>Seja Bem-Vindo ao Portal de Notícias!</h1>
                 <h2>Aqui você conseguirá acessar as mais recentes notícias sobre Biologia e Química!</h2>
+            </section>
+            <section id="buscar">
+                <form id="pesquisa">
+                <input type="search" id="buscador" placeholder="pesquise uma noticia" />
+                <button type="submit">Pesquisar</button>
+                <ul id="resultado"></ul>
+            </form>
             </section>
             <article id="titulos">
                 <h3>Biologia:</h3>
@@ -256,5 +263,6 @@
                 <a href="./disciplinas.html">Disciplinas</a>
             </section>
         </footer>
+        <script src="../js/filtro.js"></script> <!--Não funcionava se estivesse no head!-->
     </body>
 </html>
