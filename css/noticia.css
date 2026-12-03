@@ -81,6 +81,12 @@ main{
     line-height: 1.5rem;
     margin-bottom: 1.5rem;
     padding: 1rem;
+    transition: ease;
+    transition-duration: 100ms;
+}
+
+.cards:hover {
+    width: 50%;
 }
 
 .cards h3 {

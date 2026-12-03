@@ -167,4 +167,10 @@ img {
     height: 500px;
     border-radius: 10px;
     object-fit: cover;
+    transition: ease;
+    transition-duration: 100ms;
+}
+
+img:hover {
+    scale: 1.3;
 }
