@@ -61,10 +61,11 @@ font-size: x-large;
     flex-direction: column;
     padding: 20px;
     width: 30%;
-    background-color: #84be71;
+    background: linear-gradient(to right, #88c175, #9ECF8E);
     border-radius: 20px;
     font-family: sans-serif;
     color: #D9EBD3;
+    
 }
 
 h2 {
@@ -118,7 +119,7 @@ h2 {
     flex-direction: column;
     padding: 20px;
     width: 30%;
-    background-color: #84be71;
+    background: linear-gradient(to right, #88c175, #9ECF8E);
     border-radius: 20px;
     font-family: sans-serif;
     color: #D9EBD3;
@@ -152,6 +153,7 @@ h2 {
     text-decoration: underline;
     margin: 20px;
     background-color: #66c047;
+    border-radius: 20px;
     padding: 10px;
     text-align: center;
 }
