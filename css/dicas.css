@@ -219,3 +219,26 @@ footer{
 footer a {
 color: black;
 }
+
+#downloadprova a {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+}
+
+#downloadprova a::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.45), transparent);
+    animation: brilho 1.6s infinite;
+    pointer-events: none; 
+}
+
+@keyframes brilho {
+    0% { left: -100%; }
+    50%, 100% { left: 150%; }
+}
