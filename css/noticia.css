@@ -128,3 +128,24 @@ footer{
     justify-content:space-evenly;
     gap: 400px;
 }
+
+#buscar{
+    margin-left: 20%;
+    margin-top: 3%;
+
+}
+#buscar input{
+    width: 60%;
+    border-radius: 30px;
+}
+#buscar li{
+    font-size: large;
+    margin-bottom: 1%;
+}
+#buscar a{
+    color:#000000
+}
+#buscar button{
+    border-radius: 20px;
+    background-color: #BDDDB2;
+}

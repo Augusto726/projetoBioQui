@@ -5,7 +5,7 @@
         <title>Noticias-BioQui</title>
         <link rel="stylesheet" href="../css/noticia.css">
     </head>
-    <body>
+    <Não>
         <header>
             <section id="logo">
             <img src="../assets/img/noticias-logo.png" alt="logo da página de noticias"/>
@@ -25,6 +25,13 @@
             <section id="bem-vindo">
                 <h1>Seja Bem-Vindo ao Portal de Notícias!</h1>
                 <h2>Aqui você conseguirá acessar as mais recentes notícias sobre Biologia e Química!</h2>
+            </section>
+            <section id="buscar">
+                <form id="pesquisa">
+                <input type="search" id="buscador" placeholder="pesquise uma noticia" />
+                <button type="submit">Pesquisar</button>
+                <ul id="resultado"></ul>
+            </form>
             </section>
             <article id="titulos">
                 <h3>Biologia:</h3>
@@ -158,7 +165,7 @@
                             <small>Com 54 anos de vida acadêmica, cientista demonstrou em laboratório como a nano-hidrometalurgia magnética pode ser usada no processamento desses minerais críticos</small>
                         </article>
                         </a>
-                    </section>  
+                    </section>
                     <section class="cards">
                         <a href="./noticias/noticia17.html">
                         <article class="escrita-card">
@@ -256,5 +263,6 @@
                 <a href="./disciplinas.html">Disciplinas</a>
             </section>
         </footer>
+        <script src="../js/filtro.js"></script> <!--Não funcionava se estivesse no head!-->
     </body>
 </html>
