@@ -83,6 +83,7 @@ main{
     padding: 1rem;
     transition: ease;
     transition-duration: 100ms;
+    border: 1px solid #719e63
 }
 
 .cards:hover {
