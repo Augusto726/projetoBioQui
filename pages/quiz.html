@@ -11,8 +11,8 @@
   <main>
     <section id="tela-quiz">
       <header>
-        <span id="materia" class="label-materia">Biologia</span>
-        <span id="contador">1 de 10</span>
+        <b id="materia" class="label-materia">Biologia</b>
+        <b id="contador">1 de 10</b>
       </header>
       <h2 id="pergunta">Carregando...</h2>
       <fieldset id="opcoes"></fieldset>
@@ -151,7 +151,7 @@
     const telaResultado = document.getElementById("tela-resultado");
     const textoFinal = document.getElementById("texto-final");
 
-
+    
     function sortearQuestoes() {
       const copia = [...bancoQuestoes];
       for (let i = copia.length - 1; i > 0; i--) {
@@ -219,14 +219,15 @@
     };
     function reiniciar() {
       atual = 0;
-      acertos = 0;
+      acertos = 0
+      
       sortearQuestoes();
       telaResultado.classList.add("escondido");
       telaQuiz.classList.remove("escondido");
       mostrarQuestao();
     }
 
-
+    
     sortearQuestoes();
     mostrarQuestao();
   </script>

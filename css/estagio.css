@@ -1,10 +1,10 @@
-* {  
+*{  
   max-width: 800px;
   margin: 40px auto;
   background-color: #D9EBD3;
 }
 
 a {
-  background-color: #9ECF8E;
+  margin-top: 4px;
   color: #132110;
 }
