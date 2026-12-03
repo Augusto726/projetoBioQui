@@ -23,6 +23,21 @@ main {
   padding: 30px;
 }
 
+#voltar {
+  margin-bottom: 20px;
+}
+
+#voltar a {
+  color: #4f854c;
+}
+
+#tela-inicial {
+  text-align:left;
+  margin-bottom: 24px;
+  line-height: 2rem;
+}
+
+
 header {
   background-color: #8EC67D;
   color: #ffffff;
