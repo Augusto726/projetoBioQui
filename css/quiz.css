@@ -1,0 +1,142 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f5efe6;
+  font-family: Arial, sans-serif;
+  color: #222222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+main {
+  background-color: #f4faf4;
+  border: 2px solid #82b87f;
+  border-radius: 25px;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+}
+
+#voltar {
+  margin-bottom: 20px;
+}
+
+#voltar a {
+  color: #4f854c;
+}
+
+#tela-inicial {
+  text-align:left;
+  margin-bottom: 24px;
+  line-height: 2rem;
+}
+
+
+header {
+  background-color: #8EC67D;
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 22px;
+  border-radius: 30px;
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.label-materia {
+  background-color: #9ECF8E;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+h2 {
+  color: #3a6938;
+  font-size: 20px;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+
+fieldset {
+  border: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+button.opcao {
+  background-color: #ffffff;
+  color: #222222;
+  border: 2px solid #82b87f;
+  padding: 14px 18px;
+  border-radius: 20px;
+  font-size: 15px;
+  font-family: Arial, sans-serif;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+button.opcao:hover:not(:disabled) {
+  background-color: #e4f3e4;
+}
+
+button.opcao.certa {
+  background-color: #82b87f;
+  border-color: #4f854c;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+button.opcao.errada {
+  background-color: #f8d7da;
+  border-color: #d9534f;
+  color: #842029;
+}
+
+.btn-principal {
+  margin-top: 24px;
+  width: 100%;
+  padding: 14px;
+  background-color: #8EC67D;
+  color: #ffffff;
+  border: 2px solid #4f854c;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-principal:hover {
+  background-color: #4f854c;
+}
+
+.escondido {
+  display: none;
+}
+
+.resultado-box {
+  text-align: center;
+  padding: 15px 0;
+}
+
+.resultado-box h2 {
+  font-size: 24px;
+  color: #4f854c;
+  margin-bottom: 10px;
+}
+
+.resultado-box p {
+  font-size: 17px;
+  color: #222222;
+  margin-bottom: 24px;
+}

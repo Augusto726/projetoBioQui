@@ -1,0 +1,284 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+main, footer {
+margin: 0;
+font-family: Arial, sans-serif;
+color: #222222; 
+}
+
+
+
+
+body {
+    background-color: #f5efe6;
+}
+
+
+
+
+header{
+    background-color: #8EC67D;
+    display:flex;
+    flex-wrap:nowrap;
+    gap:38%;
+    height:70px;
+    color:white;
+}
+header a{
+    color: white;
+}
+
+
+
+
+#logo{
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+#logo img{
+    width:50%;
+    height:100%;     
+}
+
+
+
+
+#outras{
+display:flex;
+width:50%;
+gap:1.4rem; 
+align-items: center;
+background-color: #9ECF8E;
+border-radius:30px;
+padding: 0 1rem;
+font-size: x-large;
+}
+
+
+
+
+.banner {
+background-color: rgba(130, 184, 127, 0.725);
+color: #ffffff;
+text-align: center;
+width: 75%;
+margin: 30px auto;
+padding: 20px 30px;
+border-radius: 40px;
+}
+
+
+
+
+.banner h1 {
+margin: 0 0 8px 0;
+font-size: 24px;
+}
+
+
+
+
+.banner p {
+margin: 0;
+font-size: 15px;
+}
+
+
+
+
+.conteudo {
+width: 75%;
+margin: 30px auto;
+padding: 0 20px;
+text-align: center;
+}
+
+
+
+
+.conteudo h2 {
+color: #4f854c;
+}
+
+
+
+
+.conteudo ul {
+text-align: left;
+width: 70%;
+margin: 15px auto;
+line-height: 1.8;
+}
+
+
+
+
+.foto-projeto {
+width: 450px;
+height: 260px;
+object-fit: cover;
+background-color: #f1f1f1;
+border-radius: 15px;
+margin-top: 15px;
+}
+
+
+
+
+.secao-equipe {
+width: 85%;
+margin: 40px auto;
+padding: 0 20px;
+text-align: center;
+}
+
+
+
+
+.secao-equipe h2 {
+color: #4f854c;
+margin-bottom: 25px;
+}
+
+
+
+
+.lista-membros {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+
+
+
+.card-membro {
+width: 200px;
+background-color: #f4faf4;
+border: 2px solid #82b87f;
+border-radius: 20px;
+padding: 15px;
+text-align: center;
+animation: sombra-pulsante 3s infinite;
+}
+
+
+
+
+.card-membro img {
+width: 110px;
+height: 110px;
+border-radius: 50%;
+object-fit: cover;
+background-color: #dcdcdc;
+border: 3px solid #82b87f;
+}
+
+
+
+
+.card-membro h3 {
+margin: 10px 0 5px 0;
+color: #3a6938;
+}
+
+
+
+
+.card-membro p {
+font-size: 14px;
+margin: 6px 0;
+}
+
+
+
+
+footer {
+background-color: #82b87f;
+color: #ffffff;
+text-align: center;
+padding: 15px;
+margin-top: 40px;
+}
+
+
+
+
+.foto-projeto {
+width: 80%;
+height: auto;
+border-radius: 15px;
+margin-top: 15px;
+}
+
+
+
+
+.logo {
+display: flex;
+align-items: center;
+gap: 8px;
+text-decoration: none;
+color: #ffffff;
+font-weight: bold;
+}
+
+
+
+
+.logo img {
+width: 53px;
+height: 37px;
+object-fit: cover;
+border-radius: 5px;
+}
+
+
+
+
+ footer{
+    background-color:  #8EC67D;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content:space-evenly;
+    gap: 400px;
+}
+
+
+
+
+footer a {
+color: black;
+}
+
+
+
+
+@keyframes sombra-pulsante {
+ 0% {
+    box-shadow: 0 0 0 0 rgba(130, 184, 127, 0.7);
+ }
+ 30% {
+        box-shadow: 0 0 0 15px rgba(130, 184, 127, 0);
+}
+50% {
+        box-shadow: 0 0 0 0 rgba(130, 184, 127, 0);
+}
+}

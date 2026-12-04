@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: #8EC67D;
+    display:flex;
+    flex-wrap:nowrap;
+    gap:38%;
+    height:70px;
+    color:white;
+}
+header a{
+    color: white;
+}
+
+#logo{
+    display: flex;
+    align-items: center;
+}
+
+body {
+    background-color: #F5EFE6;
+}
+
+#logo img{
+    width:50%;
+    height:100%;
+}
+
+#outras{
+display:flex;
+width:50%;
+gap:2rem;
+align-items: center;
+background-color: #9ECF8E;
+border-radius:30px;
+padding: 0 1rem;
+font-size: x-large;
+}
+
+main{
+    margin-top: 3%;
+}
+
+#bem-vindo{
+    color: #D9EBD3;
+    background-color:#8EC67D;
+    text-align: center;
+    width: 70%;
+    margin-left:15%;
+    border-radius: 30px;
+    padding: 1%;
+}
+
+#titulos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: space-between;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 1rem;
+}
+#titulos h3 {
+    font-size: 25px;
+    color: #73a065
+}
+
+.cards{
+    color: black;
+    background-color:#BDDDB2;
+    text-align: center;
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 30px;
+    margin-top: 1.5rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    transition: ease;
+    transition-duration: 100ms;
+    border: 1px solid #719e63
+}
+
+.cards:hover {
+    width: 50%;
+}
+
+.cards h3 {
+    font-size: 25px;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.cards small {
+    font-size: 14px;
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    font-weight: 1;
+}
+
+.cards a {
+    text-decoration: none;
+}
+
+a {
+    color: black;
+}
+
+#noticias {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+footer{
+    background-color:  #8EC67D;
+    padding: 1rem;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content:space-evenly;
+    gap: 400px;
+}
+
+#buscar{
+    margin-left: 20%;
+    margin-top: 3%;
+
+}
+#buscar input{
+    width: 60%;
+    border-radius: 30px;
+}
+#buscar li{
+    font-size: large;
+    margin-bottom: 1%;
+}
+#buscar a{
+    color:#000000
+}
+#buscar button{
+    border-radius: 20px;
+    background-color: #BDDDB2;
+}

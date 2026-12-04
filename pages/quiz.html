@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz: Biologia e Química</title>
+  <link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body>
+
+  <main>
+    <section id="voltar">
+      <a href="./dicas.html"><b>← Voltar para a página de dicas</b></a>
+    </section>
+    <section id="tela-inicial">
+      <h1>Quiz de Biologia e Química</h1>
+      <p>Teste seus conhecimentos sobre Biologia e Química!</p>
+    </section>
+    <section id="tela-quiz">
+      <header>
+        <b id="materia" class="label-materia">Biologia</b>
+        <b id="contador">1 de 10</b>
+      </header>
+      <h2 id="pergunta">Carregando...</h2>
+      <section id="opcoes"></section>
+      <button id="btn-proxima" class="btn-principal escondido">Próxima pergunta</button>
+    </section>
+
+    <section id="tela-resultado" class="resultado-box escondido">
+      <h2>Fim de jogo!</h2>
+      <p id="texto-final"></p>
+      <button class="btn-principal" onclick="reiniciar()">Tentar de novo</button>
+    </section>
+  </main>
+
+  <script src="../js/quiz.js"></script>
+</body>
+</html>
