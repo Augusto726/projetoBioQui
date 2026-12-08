@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+body {
+    background-color: #F5EFE6;
+
+}
+
 #h2-hero {
     font-size: 40px;
 }
